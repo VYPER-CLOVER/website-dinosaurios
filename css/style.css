@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.encabezado {
+    height: 85px;
+    background: rgb(107, 141, 214);
+    display: flex;
+    justify-content: space-between;
+}
+
+.encabezado img {
+    transition: 0.4s ease-in-out;
+}
+
+.encabezado img:hover {
+    filter: drop-shadow(1px 1px 1px white);
+    transform: scale(0.9);
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    margin-right: 10px;
+}
+
+.menu a {
+    margin-right: 10px;
+    text-decoration: none;
+    font-size: 18px;
+    color: rgb(28, 28, 77);
+}
+
+.btncontactos {
+    background: rgb(28, 28, 77);
+    padding: 10px;
+    border-radius: 17px;
+    color: whitesmoke !important;
+    transition: 0.3s ease-in-out;
+}
+
+.btncontactos:hover {
+    transform: scale(0.9);
+}
+
+.ayestaras {
+    padding-bottom: 3px;
+}
+
+.ayestaras:hover {
+    border-bottom: 5px solid;
+    border-image: linear-gradient(to right, #fff, rgb(28, 28, 77))1;
+}
+
+.carousel-inner img {
+    height: 85vh;
+}
+
+.contenedor{
+    max-width: 1250px;
+    width: 95%;
+    display: flex;
+    margin: 50px auto;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.tarjetas{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    height: 450px;
+    border-radius: 15px;
+    box-shadow: 2px 2px 2px #2c3947;
+    padding: 15px;
+    transition: 0.3s ease-in-out;
+}
+
+.tarjetas h1{
+    text-align: center;
+    font-size: 30px;
+    color: #2c3947;
+    list-style: bold;
+    margin-bottom: 5px;
+}
+
+.tarjetas h2{
+    color: green    ;
+    font-size: 25px;
+}
+
+.tarjetas h3{
+    font-size: 20px;
+    padding: 10px;
+    background: #1b3eb1;
+    color: white;
+    border-radius: 5px;
+    width: 140px;
+    text-align: center;
+}
+
+.tarjetas p{
+    font-size: 20px;
+    line-height: 25px;
+    color: black;
+}
+
+.tarjetas img{
+    max-width: 200px;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-left: 30px;
+}
+
+.tarjetas:hover{
+    transform: scale(0.9);
+}
+
+.contenedor_form{
+    margin: 50px auto;
+    width: 400px;
+    height: 100px;
+    box-shadow: 2px 5px 5px black;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.contenedor_form input{
+    border-radius: 10px;
+    height: 35px;
+}
+
+.contenedor_form button{
+    height: 40px;
+    width: 90px;
+    border-radius: 10px;
+    background-color: #2c3947;
+    color: whitesmoke;
+    transition: 0.5s ease-in-out;
+}
+
+.contenedor_form button:hover{
+    background: linear-gradient(to right, #f1f1f1, #2c3947);
+    transform: scale(0.9);
+    box-shadow: 1px 1px 6px blue;
+}
+
+footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+.info{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+}
+
+.info img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+}
+
+.info p{
+    line-height: 25px;
+    font-size: 16px;
+    text-align: left;
+}
+
+.redes{
+    width: 45%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.redes img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.nav{
+    width: 15%;
+    display: flex;
+    flex-direction: column;
+}
+
+.btnfav{
+    border: none;
+    background: transparent;
+    transition: all 0.5s ease-in-out;
+}
+
+.btnfav:hover{
+    transform: scale(1.1);
+    filter: drop-shadow(1px 1px 2px red);
+}
+
+@media (max-width:750px) {
+    .encabezado{
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        align-items: center;
+    }
+    .encabezado img{
+        width: 150px;
+        height: 150px;
+        margin: 5px auto;
+    }
+    .menu{
+        display: flex;
+        flex-direction: column;
+        margin: 10px auto;
+    }
+    .menu a{
+        gap: 10px auto;
+        margin: 8px auto;
+        font-size: 20px;
+    }
+    footer{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .info p{
+        font-size: 18px;
+        line-height: 35px;
+    }
+
+
+}
